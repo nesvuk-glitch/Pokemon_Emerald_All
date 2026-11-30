@@ -327,7 +327,7 @@ The full unlockable list (27 outfits): Aqua, Brazil, Chikorita, Cyndaquil, Dark,
 
 Trade evolutions have been restored while keeping alternative evolution methods for solo players:
 
-**Pure Trade Evolutions** (Trade OR Level 70):
+**Pure Trade Evolutions** (Trade OR Level 40):
 * Kadabra → Alakazam
 * Machoke → Machamp
 * Graveler → Golem
@@ -336,16 +336,16 @@ Trade evolutions have been restored while keeping alternative evolution methods 
 **Trade-Item Evolutions** (Trade with Item OR Use Item at Level):
 | Pokémon | Evolution | Trade Item | Item Use Level |
 |---------|-----------|------------|----------------|
-| Poliwhirl | Politoed | King's Rock | Lv60+ |
-| Slowpoke | Slowking | King's Rock | Lv60+ |
-| Onix | Steelix | Metal Coat | Lv60+ |
-| Seadra | Kingdra | Dragon Scale | Lv60+ |
-| Scyther | Scizor | Metal Coat | Lv60+ |
+| Poliwhirl | Politoed | King's Rock | Lv40+ |
+| Slowpoke | Slowking | King's Rock | Lv40+ |
+| Onix | Steelix | Metal Coat | Lv40+ |
+| Seadra | Kingdra | Dragon Scale | Lv40+ |
+| Scyther | Scizor | Metal Coat | Lv40+ |
 | Porygon | Porygon2 | Up-Grade | Lv40+ |
-| Clamperl | Huntail | Deep Sea Tooth | Lv60+ |
-| Clamperl | Gorebyss | Deep Sea Scale | Lv60+ |
+| Clamperl | Huntail | Deep Sea Tooth | Lv40+ |
+| Clamperl | Gorebyss | Deep Sea Scale | Lv40+ |
 
-*This allows players to evolve Pokémon through trading (original method) or wait until higher levels for solo play.*
+*This allows players to evolve Pokémon through trading (original method) or use the solo evolution methods from level 40 onward.*
 
 #### True Shiny Indicator
 
