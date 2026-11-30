@@ -6192,3 +6192,15 @@ static const struct SpriteFrameImage sPicTable_EspeonOld[] = {
     overworld_frame(gObjectEventPic_EspeonOld, 2, 2, 2),
     overworld_frame(gObjectEventPic_EspeonOld, 2, 2, 2),
 };
+
+static const struct SpriteFrameImage sPicTable_SeviiBoat[] = {
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+    overworld_frame(gObjectEventPic_SeviiBoat, 4, 16, 0),
+};

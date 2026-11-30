@@ -40,6 +40,15 @@ Veritas is a sister project to Legacy and Enhanced, not a fork-with-tweaks. Most
 * To set up the repository, see [INSTALL.md](INSTALL.md).
 * For patching instructions, see the original [Emerald Legacy Enhanced README](https://github.com/Exclsior/Pokemon_Emerald_Legacy_Enhanced#download-and-play).
 
+## Sevii Islands preview in this fork
+
+After the Pokémon League, a new sailor in **Lilycove Harbor** offers a round trip
+to **One Island**. This first milestone includes the harbor, village, two houses,
+and the Pokémon Network Center with working healing and PC storage. Maps and
+graphics are adapted from [Pokémon Crossroads](https://github.com/eonlynx/pokecrossroads).
+The other islands, routes outside town, and Celio's quests are not included yet.
+See [the port notes and in-game screenshots](docs/sevii-one-island.md).
+
 ## What's New in Veritas
 
 This fork includes (almost) all features from Pokémon Emerald Legacy Enhanced (see [Base Features](#base-features-from-emerald-legacy-enhanced) below), plus the following additions and changes:

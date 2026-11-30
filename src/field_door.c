@@ -1,4 +1,5 @@
 #include "global.h"
+#include "tilesets.h"
 #include "event_data.h"
 #include "field_door.h"
 #include "field_camera.h"
@@ -318,6 +319,14 @@ static void DrawCurrentDoorAnimFrame(const struct DoorGraphics *gfx, u32 x, u32 
 {
     u16 tiles[24];
 
+    // Sevii doors animate a single 16x16 block. Preserve the facade above it.
+    if (gfx->size == 3)
+    {
+        BuildDoorTiles(&tiles[0], DOOR_TILE_START_SIZE1 + 4, &paletteNums[4]);
+        DrawDoorMetatileAt(x, y, &tiles[0]);
+        return;
+    }
+
     if (gfx->size == 2)
     {
         // Top left metatile
@@ -423,8 +432,21 @@ static const struct DoorAnimFrame *GetLastDoorFrame(const struct DoorAnimFrame *
     return frame - 1;
 }
 
+static const u8 sSeviiHouseDoor[] = INCBIN_U8("graphics/door_anims/sevii_house.4bpp");
+static const u8 sSeviiCenterDoor[] = INCBIN_U8("graphics/door_anims/sevii_center.4bpp");
+// BuildDoorTiles reads eight entries starting at index four for a lower block.
+static const u8 sSeviiHouseDoorPalettes[] = {5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5};
+static const u8 sSeviiCenterDoorPalettes[] = {3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3};
+static const struct DoorGraphics sSeviiDoorGraphics[] = {
+    {384, DOOR_SOUND_NORMAL, 3, sSeviiHouseDoor, sSeviiHouseDoorPalettes},
+    {385, DOOR_SOUND_NORMAL, 3, sSeviiCenterDoor, sSeviiCenterDoorPalettes},
+    {0, 0, 0, NULL, NULL},
+};
+
 static const struct DoorGraphics *GetDoorGraphics(const struct DoorGraphics *gfx, u16 metatileNum)
 {
+    if (gMapHeader.mapLayout->primaryTileset == &gTileset_SeviiVillage)
+        gfx = sSeviiDoorGraphics;
     while (gfx->tiles != NULL)
     {
         if (gfx->metatileNum == metatileNum)

@@ -1079,3 +1079,11 @@ Common_EventScript_LegendaryRanAway::
 	.include "data/text/frontier_brain.inc"
 	.include "data/text/save.inc"
 	.include "data/text/birch_speech.inc"
+
+@ Sevii Island 1, adapted from Pokemon Crossroads.
+	.include "data/maps/SeviiOneIsland/scripts.inc"
+	.include "data/maps/SeviiOneIsland_Harbor/scripts.inc"
+	.include "data/maps/SeviiOneIsland_House1/scripts.inc"
+	.include "data/maps/SeviiOneIsland_House2/scripts.inc"
+	.include "data/maps/SeviiOneIsland_PokemonCenter_1F/scripts.inc"
+	.include "data/maps/SeviiOneIsland_PokemonCenter_2F/scripts.inc"

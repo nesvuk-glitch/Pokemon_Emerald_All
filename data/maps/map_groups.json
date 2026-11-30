@@ -34,7 +34,8 @@
     "gMapGroup_IndoorRoute113",
     "gMapGroup_IndoorRoute123",
     "gMapGroup_IndoorRoute119",
-    "gMapGroup_IndoorRoute124"
+    "gMapGroup_IndoorRoute124",
+    "gMapGroup_SeviiOneIsland"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -621,5 +622,13 @@
   ],
   "gMapGroup_IndoorRoute124": [
     "Route124_DivingTreasureHuntersHouse"
+  ],
+  "gMapGroup_SeviiOneIsland": [
+    "SeviiOneIsland",
+    "SeviiOneIsland_Harbor",
+    "SeviiOneIsland_House1",
+    "SeviiOneIsland_House2",
+    "SeviiOneIsland_PokemonCenter_1F",
+    "SeviiOneIsland_PokemonCenter_2F"
   ]
 }
