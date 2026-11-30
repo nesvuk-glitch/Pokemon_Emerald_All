@@ -1210,3 +1210,5 @@ static void BlendAnimPalette_BattleDome_FloorLightsNoBlend(u16 timer)
             sSecondaryTilesetAnimCallback = NULL;
     }
 }
+
+#include "data/tilesets/sevii_anims.h"

@@ -892,3 +892,6 @@ const u32 gObjectEventPic_Courtney[] = INCBIN_U32("graphics/object_events/pics/p
 const u16 gObjectEventPal_Courtney[] = INCBIN_U16("graphics/object_events/pics/people/team_magma/courtney.gbapal");
 const u32 gObjectEventPic_Zinnia[] = INCBIN_U32("graphics/object_events/pics/people/zinnia.4bpp");
 const u16 gObjectEventPal_Zinnia[] = INCBIN_U16("graphics/object_events/pics/people/zinnia.gbapal");
+
+const u16 gObjectEventPic_SeviiBoat[] = INCBIN_U16("graphics/object_events/pics/misc/sevii_boat.4bpp");
+const u16 gObjectEventPal_SeviiBoat[] = INCBIN_U16("graphics/object_events/palettes/sevii_boat.gbapal");

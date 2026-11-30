@@ -591,8 +591,16 @@
 // gMapGroup_IndoorRoute124
 #define MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE (0 | (33 << 8))
 
-#define MAP_GROUPS_COUNT 34
+// gMapGroup_SeviiOneIsland
+#define MAP_SEVII_ONE_ISLAND                   (0 | (34 << 8))
+#define MAP_SEVII_ONE_ISLAND_HARBOR            (1 | (34 << 8))
+#define MAP_SEVII_ONE_ISLAND_HOUSE1            (2 | (34 << 8))
+#define MAP_SEVII_ONE_ISLAND_HOUSE2            (3 | (34 << 8))
+#define MAP_SEVII_ONE_ISLAND_POKEMON_CENTER_1F (4 | (34 << 8))
+#define MAP_SEVII_ONE_ISLAND_POKEMON_CENTER_2F (5 | (34 << 8))
 
-// static const u8 MAP_GROUP_COUNT[] = {57, 5, 5, 6, 7, 8, 9, 7, 7, 14, 8, 17, 10, 23, 13, 15, 15, 2, 2, 2, 3, 1, 1, 1, 108, 61, 89, 2, 1, 13, 1, 1, 3, 1, 0};
+#define MAP_GROUPS_COUNT 35
+
+// static const u8 MAP_GROUP_COUNT[] = {57, 5, 5, 6, 7, 8, 9, 7, 7, 14, 8, 17, 10, 23, 13, 15, 15, 2, 2, 2, 3, 1, 1, 1, 108, 61, 89, 2, 1, 13, 1, 1, 3, 1, 6, 0};
 
 #endif // GUARD_CONSTANTS_MAP_GROUPS_H
